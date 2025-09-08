@@ -1,0 +1,48 @@
+<Page x:Class="StarkIndustryApp.SubscribePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="SubscribePage">
+    
+    <Page.Background>
+        <ImageBrush ImageSource="file:///C:/Users/strei/Desktop/projet%20marvel/ProjetMarvel/ProjetMarvel/Images/Vision_background.png" Stretch="UniformToFill"/>
+    </Page.Background>
+
+    <Page.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/StarkIndustry;component/Style/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Page.Resources>
+
+    <Grid Margin="10">
+        <StackPanel Margin="10" HorizontalAlignment="Center" VerticalAlignment="Center" Width="500">
+            <Image Source="pack://application:,,,/Images/Vision_logo.png"
+                   Height="100"
+                   Stretch="Uniform"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,20"/>
+            <TextBlock Text="Identité Civile" Foreground="White" Width="400"/>
+            <TextBox x:Name="NomUtilisateurTextBox" Style="{StaticResource RoundedTextBoxStyle}" Margin="0,0,0,10" Width="400"/>
+
+            <TextBlock Text="Mot de passe" Margin="0,0,0,5" Foreground="White" Width="400"/>
+            <PasswordBox x:Name="MotDePasseBox" Style="{StaticResource RoundedPasswordBoxStyle}" Margin="0,0,0,10" Width="400"/>
+
+            <Button Content="S'inscrire" Click="SubmitSubscription" Style="{StaticResource RoundedButtonStyle}" Margin="0,10" />
+            <Button Content="Retour à l'accueil" Click="RetourAccueil" Style="{StaticResource SubscribeButtonStyle}" Margin="0,10" Height="30" Width="250">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="border" Background="{TemplateBinding Background}" CornerRadius="8">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="border" Property="Background" Value="#3C693C"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+        </StackPanel>
+    </Grid>
+</Page>

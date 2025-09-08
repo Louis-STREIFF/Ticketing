@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|c:\\users\\strei\\desktop\\projet marvel\\projetmarvel\\projetmarvel\\ticketcreationwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|solutionrelative:ticketcreationwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|c:\\users\\strei\\desktop\\projet marvel\\projetmarvel\\projetmarvel\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|c:\\users\\strei\\desktop\\projet marvel\\projetmarvel\\projetmarvel\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|solutionrelative:ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|c:\\users\\strei\\desktop\\projet marvel\\projetmarvel\\projetmarvel\\adminticketviewwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|solutionrelative:adminticketviewwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|c:\\users\\strei\\desktop\\projet marvel\\projetmarvel\\projetmarvel\\adminticketviewwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|solutionrelative:adminticketviewwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\ProjetGhibli.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProjetGhibli.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|c:\\users\\strei\\desktop\\projet marvel\\projetmarvel\\projetmarvel\\adminticketviewwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|solutionrelative:adminticketviewwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|c:\\users\\strei\\desktop\\projet marvel\\projetmarvel\\projetmarvel\\projetghibli.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|solutionrelative:projetghibli.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|c:\\users\\strei\\desktop\\projet marvel\\projetmarvel\\projetmarvel\\ticketcreationwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|solutionrelative:ticketcreationwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|c:\\users\\strei\\desktop\\projet marvel\\projetmarvel\\projetmarvel\\app.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|solutionrelative:app.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|c:\\users\\strei\\desktop\\projet marvel\\projetmarvel\\projetmarvel\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|c:\\users\\strei\\desktop\\projet marvel\\projetmarvel\\projetmarvel\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E39B5855-8AFF-4FCE-B048-7FA7040C748D}|ProjetGhibli.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 251,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T12:01:31.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminTicketViewWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\AdminTicketViewWindow.xaml",
+              "RelativeDocumentMoniker": "AdminTicketViewWindow.xaml",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\AdminTicketViewWindow.xaml",
+              "RelativeToolTip": "AdminTicketViewWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-14T09:12:58.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketCreationWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\TicketCreationWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TicketCreationWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\TicketCreationWindow.xaml.cs*",
+              "RelativeToolTip": "TicketCreationWindow.xaml.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:19:34.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\Ticket.cs",
+              "RelativeDocumentMoniker": "Ticket.cs",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\Ticket.cs",
+              "RelativeToolTip": "Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T22:49:02.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProjetGhibli.csproj.user",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\ProjetGhibli.csproj.user",
+              "RelativeDocumentMoniker": "ProjetGhibli.csproj.user",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\ProjetGhibli.csproj.user",
+              "RelativeToolTip": "ProjetGhibli.csproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2025-05-13T18:55:07.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminTicketViewWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\AdminTicketViewWindow.xaml",
+              "RelativeDocumentMoniker": "AdminTicketViewWindow.xaml",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\AdminTicketViewWindow.xaml",
+              "RelativeToolTip": "AdminTicketViewWindow.xaml",
+              "ViewState": "AgIAAEcAAAAAAAAAAADwv1AAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-13T17:52:34.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProjetGhibli.csproj",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\ProjetGhibli.csproj",
+              "RelativeDocumentMoniker": "ProjetGhibli.csproj",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\ProjetGhibli.csproj",
+              "RelativeToolTip": "ProjetGhibli.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-13T18:55:13.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminTicketViewWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\AdminTicketViewWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AdminTicketViewWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\AdminTicketViewWindow.xaml.cs",
+              "RelativeToolTip": "AdminTicketViewWindow.xaml.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAADwv4QAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T17:52:48.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TicketCreationWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\TicketCreationWindow.xaml",
+              "RelativeDocumentMoniker": "TicketCreationWindow.xaml",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\TicketCreationWindow.xaml",
+              "RelativeToolTip": "TicketCreationWindow.xaml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-13T11:19:23.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-13T11:12:33.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T10:52:52.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\strei\\Desktop\\projet marvel\\ProjetMarvel\\ProjetMarvel\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwBEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-12T12:01:39.406Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

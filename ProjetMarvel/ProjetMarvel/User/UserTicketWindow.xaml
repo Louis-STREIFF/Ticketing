@@ -1,0 +1,25 @@
+<Window x:Class="StarkIndustryApp.UserTicketsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Mes Tickets"
+        Height="500"
+        Width="800"
+        WindowStartupLocation="CenterScreen">
+    
+    <Grid Margin="10">
+        <DataGrid x:Name="UserTicketsDataGrid"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Ticket" Binding="{Binding nom_ticket}" />
+                <DataGridTextColumn Header="Demande" Binding="{Binding demande}" />
+                <DataGridTextColumn Header="Date" Binding="{Binding date_creation}" />
+                <DataGridTextColumn Header="Statut" Binding="{Binding statut}" />
+                <DataGridTextColumn Header="Priorité" Binding="{Binding priorite}" />
+                <DataGridTextColumn Header="Catégorie" Binding="{Binding categorie}" />
+                <DataGridTextColumn Header="Service" Binding="{Binding service}" />
+                <DataGridTextColumn Header="Technicien" Binding="{Binding technicien}" />
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>

@@ -1,0 +1,54 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>ProjetGhibli</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SharpVectors.Wpf" Version="1.8.4.2" />
+    <PackageReference Include="SQL" Version="1.0.0.1" />
+    <PackageReference Include="SQLite" Version="3.13.0" />
+    <PackageReference Include="System.Data.SQLite.Core" Version="1.0.119" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Update="Admin\AdminTicketViewWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <XamlRuntime>Wpf</XamlRuntime>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="User\TicketCreationWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <XamlRuntime>Wpf</XamlRuntime>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="User\SubscribePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <XamlRuntime>Wpf</XamlRuntime>
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Font\LuckiestGuy-Regular.ttf" />
+    <Resource Include="Fonts\LuckiestGuy-Regular.ttf" />
+    <None Remove="Images\Vision_logo.png" />
+    <Resource Include="Images\Vision_logo.png" />
+    <None Remove="Images\Background2.png" />
+    <Resource Include="Images\Background2.png" />
+    <None Remove="Fonts\Hey Comic.ttf" />
+    <Resource Include="Fonts\Hey Comic.ttf" />
+    <None Remove="Images\Visionbackground.png" />
+    <Resource Include="Images\Visionbackground.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\radial a57d.svg" />
+  </ItemGroup>
+
+</Project>
