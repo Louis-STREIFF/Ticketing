@@ -1,53 +1,71 @@
 using System;
 using System.Collections.Generic;
 using System.Data.SQLite;
+using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Threading;
 
 namespace StarkIndustryApp
 {
     public partial class AdminTicketViewWindow : Window
     {
-        private readonly string connectionString = "Data Source=\"C:\\Users\\strei\\Desktop\\projet marvel\\Database Marvel\\DatabaseMarvel\\identifier.sqlite\";Version=3;";
+        private readonly string connectionString =
+            "Data Source=\"C:\\Users\\strei\\Desktop\\projet marvel\\Database Marvel\\DatabaseMarvel\\identifier.sqlite\";Version=3;";
+
         private Ticket selectedTicket;
 
         public AdminTicketViewWindow()
         {
             InitializeComponent();
-            LoadTickets();
-        }
 
-        private void LoadTickets()
+            this.Loaded += async (_, __) =>
+            {
+                _ = StartCleanupTimerAsync();
+                await LoadTicketsAsync();
+            };
+        }
+        private async Task LoadTicketsAsync()
         {
             try
             {
-                List<Ticket> tickets = new List<Ticket>();
-                using (var connection = new SQLiteConnection(connectionString))
+                var tickets = await Task.Run(() =>
                 {
-                    connection.Open();
-                    string query = "SELECT * FROM ticket";
+                    var list = new List<Ticket>();
 
-                    using (var cmd = new SQLiteCommand(query, connection))
-                    using (var reader = cmd.ExecuteReader())
+                    using (var connection = new SQLiteConnection(connectionString))
                     {
-                        while (reader.Read())
+                        connection.Open();
+
+                        string query = @"
+SELECT id_ticket, nom_ticket, demande, date_creation, nom_utilisateur,
+       technicien, categorie, service, statut, priorite
+FROM ticket;";
+
+                        using (var cmd = new SQLiteCommand(query, connection))
+                        using (var reader = cmd.ExecuteReader())
                         {
-                            var ticket = new Ticket(
-                                reader.GetInt64(reader.GetOrdinal("id_ticket")),
-                                reader["nom_ticket"]?.ToString() ?? "",
-                                reader["demande"]?.ToString() ?? "",
-                                reader["date_creation"]?.ToString() ?? "",
-                                reader["nom_utilisateur"]?.ToString() ?? "",
-                                reader["technicien"]?.ToString() ?? "",
-                                reader["categorie"]?.ToString() ?? "",
-                                reader["service"]?.ToString() ?? "",
-                                reader["statut"]?.ToString() ?? "",
-                                reader["priorite"]?.ToString() ?? ""
-                            );
-                            tickets.Add(ticket);
+                            while (reader.Read())
+                            {
+                                var ticket = new Ticket(
+                                    reader.GetInt64(reader.GetOrdinal("id_ticket")),
+                                    reader["nom_ticket"]?.ToString() ?? "",
+                                    reader["demande"]?.ToString() ?? "",
+                                    reader["date_creation"]?.ToString() ?? "",
+                                    reader["nom_utilisateur"]?.ToString() ?? "",
+                                    reader["technicien"]?.ToString() ?? "",
+                                    reader["categorie"]?.ToString() ?? "",
+                                    reader["service"]?.ToString() ?? "",
+                                    reader["statut"]?.ToString() ?? "",
+                                    reader["priorite"]?.ToString() ?? ""
+                                );
+                                list.Add(ticket);
+                            }
                         }
                     }
-                }
+
+                    return list;
+                });
 
                 TicketsDataGrid.ItemsSource = tickets;
             }
@@ -56,7 +74,45 @@ namespace StarkIndustryApp
                 MessageBox.Show("Erreur lors du chargement des tickets : " + ex.Message);
             }
         }
+        private async Task StartCleanupTimerAsync()
+        {
+            await Task.Delay(TimeSpan.FromSeconds(20));
+            await RunCleanupAsync();
 
+            var timer = new DispatcherTimer
+            {
+                Interval = TimeSpan.FromMinutes(3)
+            };
+            timer.Tick += async (s, e) => await RunCleanupAsync();
+            timer.Start();
+        }
+
+        private Task RunCleanupAsync()
+        {
+            return Task.Run(() =>
+            {
+                try
+                {
+                    using (var connection = new SQLiteConnection(connectionString))
+                    {
+                        connection.Open();
+
+                        var sql = @"
+DELETE FROM ticket
+WHERE statut IN ('fermé','Fermé','Ferme','ferme')
+  AND closed_at_utc IS NOT NULL
+  AND datetime(closed_at_utc) <= datetime('now','-1 minute');";
+
+                        using (var cmd = new SQLiteCommand(sql, connection))
+                            cmd.ExecuteNonQuery();
+                    }
+                }
+                catch
+                {
+                    // silencieux
+                }
+            });
+        }
         private void TicketsDataGrid_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
             selectedTicket = TicketsDataGrid.SelectedItem as Ticket;
@@ -83,12 +139,11 @@ namespace StarkIndustryApp
         
         private void Retour_Click(object sender, RoutedEventArgs e)
         {
-            MainWindow loginWindow = new MainWindow();
+            var loginWindow = new MainWindow();
             loginWindow.Show();
             this.Close();
         }
-
-        private void UpdateButton_Click(object sender, RoutedEventArgs e)
+        private async void UpdateButton_Click(object sender, RoutedEventArgs e)
         {
             if (selectedTicket == null)
             {
@@ -96,42 +151,48 @@ namespace StarkIndustryApp
                 return;
             }
 
-            string statut = (StatutComboBox.SelectedItem as ComboBoxItem)?.Content.ToString();
-            string priorite = (PrioriteComboBox.SelectedItem as ComboBoxItem)?.Content.ToString();
-            string categorie = (CategorieComboBox.SelectedItem as ComboBoxItem)?.Content.ToString();
-            string service = (ServiceComboBox.SelectedItem as ComboBoxItem)?.Content.ToString();
-            string technicien = (TechnicienComboBox.SelectedItem as ComboBoxItem)?.Content.ToString();
+            string statut = (StatutComboBox.SelectedItem as ComboBoxItem)?.Content?.ToString();
+            string priorite = (PrioriteComboBox.SelectedItem as ComboBoxItem)?.Content?.ToString();
+            string categorie = (CategorieComboBox.SelectedItem as ComboBoxItem)?.Content?.ToString();
+            string service = (ServiceComboBox.SelectedItem as ComboBoxItem)?.Content?.ToString();
+            string technicien = (TechnicienComboBox.SelectedItem as ComboBoxItem)?.Content?.ToString();
 
             try
             {
-                using (var connection = new SQLiteConnection(connectionString))
+                await Task.Run(() =>
                 {
-                    connection.Open();
-
-                    string updateQuery = @"
-                        UPDATE ticket SET 
-                            statut = @statut,
-                            priorite = @priorite,
-                            categorie = @categorie,
-                            service = @service,
-                            technicien = @technicien
-                        WHERE id_ticket = @id";
-
-                    using (var cmd = new SQLiteCommand(updateQuery, connection))
+                    using (var connection = new SQLiteConnection(connectionString))
                     {
-                        cmd.Parameters.AddWithValue("@statut", statut);
-                        cmd.Parameters.AddWithValue("@priorite", priorite);
-                        cmd.Parameters.AddWithValue("@categorie", categorie);
-                        cmd.Parameters.AddWithValue("@service", service);
-                        cmd.Parameters.AddWithValue("@technicien", technicien);
-                        cmd.Parameters.AddWithValue("@id", selectedTicket.id_ticket);
+                        connection.Open();
 
-                        cmd.ExecuteNonQuery();
+                        const string updateQuery = @"
+UPDATE ticket SET 
+    statut = @statut,
+    priorite = @priorite,
+    categorie = @categorie,
+    service = @service,
+    technicien = @technicien,
+    closed_at_utc = CASE 
+        WHEN @statut IN ('fermé','Fermé','Ferme','ferme') THEN CURRENT_TIMESTAMP 
+        ELSE NULL 
+    END
+WHERE id_ticket = @id";
+
+                        using (var cmd = new SQLiteCommand(updateQuery, connection))
+                        {
+                            cmd.Parameters.AddWithValue("@statut", statut);
+                            cmd.Parameters.AddWithValue("@priorite", priorite);
+                            cmd.Parameters.AddWithValue("@categorie", categorie);
+                            cmd.Parameters.AddWithValue("@service", service);
+                            cmd.Parameters.AddWithValue("@technicien", technicien);
+                            cmd.Parameters.AddWithValue("@id", selectedTicket.id_ticket);
+                            cmd.ExecuteNonQuery();
+                        }
                     }
-                }
+                });
 
                 MessageBox.Show("Ticket mis à jour avec succès !");
-                LoadTickets();
+                await LoadTicketsAsync();
             }
             catch (Exception ex)
             {

@@ -13,6 +13,9 @@
         public string service { get; set; }
         public string statut { get; set; }
         public string priorite { get; set; }
+        
+        public string closed_at_utc { get; set; }
+
 
         public Ticket(long id, string nom, string demande, string dateCreation, string nomUtilisateur, string technicien, string categorie, string service, string statut, string priorite)
         {

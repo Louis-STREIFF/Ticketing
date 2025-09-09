@@ -23,7 +23,10 @@ namespace StarkIndustryApp
             using (var connection = new SQLiteConnection($"Data Source={dbPath};Version=3;"))
             {
                 connection.Open();
-                string query = "SELECT * FROM ticket WHERE id_utilisateur = @userId";
+                string query = @"
+SELECT nom_ticket, demande, date_creation, statut, priorite, categorie, service, technicien
+FROM ticket
+WHERE id_utilisateur = @userId;";
 
                 using (var cmd = new SQLiteCommand(query, connection))
                 {
@@ -35,14 +38,14 @@ namespace StarkIndustryApp
                         {
                             tickets.Add(new Ticket
                             {
-                                nom_ticket = reader["nom_ticket"].ToString(),
-                                demande = reader["demande"].ToString(),
+                                nom_ticket    = reader["nom_ticket"].ToString(),
+                                demande       = reader["demande"].ToString(),
                                 date_creation = reader["date_creation"].ToString(),
-                                statut = reader["statut"].ToString(),
-                                priorite = reader["priorite"].ToString(),
-                                categorie = reader["categorie"].ToString(),
-                                service = reader["service"].ToString(),
-                                technicien = reader["technicien"].ToString()
+                                statut        = reader["statut"].ToString(),
+                                priorite      = reader["priorite"].ToString(),
+                                categorie     = reader["categorie"].ToString(),
+                                service       = reader["service"].ToString(),
+                                technicien    = reader["technicien"].ToString()
                             });
                         }
                     }

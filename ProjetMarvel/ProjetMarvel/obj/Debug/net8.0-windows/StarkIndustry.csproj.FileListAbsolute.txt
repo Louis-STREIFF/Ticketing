@@ -47,3 +47,4 @@ C:\Users\strei\Desktop\projet marvel\ProjetMarvel\ProjetMarvel\bin\Debug\net8.0-
 C:\Users\strei\Desktop\projet marvel\ProjetMarvel\ProjetMarvel\bin\Debug\net8.0-windows\SharpVectors.Rendering.Wpf.dll
 C:\Users\strei\Desktop\projet marvel\ProjetMarvel\ProjetMarvel\bin\Debug\net8.0-windows\SharpVectors.Runtime.Wpf.dll
 C:\Users\strei\Desktop\projet marvel\ProjetMarvel\ProjetMarvel\obj\Debug\net8.0-windows\Style\Styles.baml
+C:\Users\strei\Desktop\projet marvel\ProjetMarvel\ProjetMarvel\obj\Debug\net8.0-windows\StarkIndustry.sourcelink.json
